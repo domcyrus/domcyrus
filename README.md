@@ -8,7 +8,7 @@ Systems, Kubernetes, and networking engineer building fast, security-conscious o
 - **[kubectl-rustnet](https://github.com/domcyrus/kubectl-rustnet)** — `kubectl` plugin to run RustNet as a debug pod on Kubernetes nodes.
 - **[FFmpeg Exporter](https://github.com/domcyrus/ffmpeg_exporter)** — Prometheus exporter for media stream metrics.
 
-#### Security Research & Disclosures
+#### Security Disclosures
 
 - **[CVE-2026-145372](https://github.com/advisories/GHSA-vwc3-94w5-r373) / [ISTIO-SECURITY-2026-010](https://istio.io/latest/news/security/istio-security-2026-010/)** *(CVSS 7.7 · High)* — Discovered and reported a namespace-scoped `istiod` crash-loop (DoS) vulnerability in Istio when Gateway API is disabled (fixed in Istio 1.30.9, 1.31.5, and 1.32.1).
 
