@@ -10,7 +10,7 @@ Systems, Kubernetes, and networking engineer building fast, security-conscious o
 
 #### Security Disclosures
 
-- **[CVE-2026-145372](https://github.com/advisories/GHSA-vwc3-94w5-r373) / [ISTIO-SECURITY-2026-010](https://istio.io/latest/news/security/istio-security-2026-010/)** *(CVSS 7.7 · High)* — Discovered and reported a namespace-scoped `istiod` crash-loop (DoS) vulnerability in Istio when Gateway API is disabled (fixed in Istio 1.30.9, 1.31.5, and 1.32.1).
+- **[CVE-2026-145372](https://www.cve.org/CVERecord?id=CVE-2026-145372) / [GHSA-vwc3-94w5-r373](https://github.com/advisories/GHSA-vwc3-94w5-r373) / [ISTIO-SECURITY-2026-010](https://istio.io/latest/news/security/istio-security-2026-010/)** *(CVSS 7.7 · High)* — Discovered and reported a namespace-scoped `istiod` crash-loop (DoS) vulnerability in Istio when Gateway API is disabled (fixed in Istio 1.30.9, 1.31.5, and 1.32.1).
 
 #### Selected Open-Source Contributions (since 2018)
 
